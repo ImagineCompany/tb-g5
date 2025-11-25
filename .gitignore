@@ -1,0 +1,49 @@
+# Sistema de Tabelas G5 - GitIgnore
+
+# Arquivos de configuração local
+tb/config/database.php
+
+# Logs
+*.log
+error_log
+debug.log
+
+# Arquivos temporários
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# Diretórios de IDE
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Mac OS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Backups
+*.bak
+*.backup
+*.old
+
+# Uploads (se houver)
+uploads/
+temp/
+
+# Vendor (se usar Composer)
+vendor/
+composer.lock
+
+# Node modules (se usar NPM)
+node_modules/
+package-lock.json

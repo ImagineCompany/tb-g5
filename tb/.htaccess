@@ -1,0 +1,34 @@
+# Configurações do Apache para Sistema Tabelas G5
+
+# Habilita rewrite engine
+RewriteEngine On
+
+# Define charset padrão
+AddDefaultCharset UTF-8
+
+# Prevenir listagem de diretórios
+Options -Indexes
+
+# Páginas de erro customizadas (opcional)
+# ErrorDocument 404 /404.php
+# ErrorDocument 500 /500.php
+
+# Compressão GZIP (opcional, melhora performance)
+<IfModule mod_deflate.c>
+    AddOutputFilterByType DEFLATE text/html text/plain text/xml text/css text/javascript application/javascript
+</IfModule>
+
+# Cache de arquivos estáticos
+<IfModule mod_expires.c>
+    ExpiresActive On
+    ExpiresByType text/css "access plus 1 month"
+    ExpiresByType application/javascript "access plus 1 month"
+    ExpiresByType image/jpeg "access plus 1 year"
+    ExpiresByType image/png "access plus 1 year"
+</IfModule>
+
+# Segurança: Prevenir acesso a arquivos sensíveis
+<FilesMatch "\.(htaccess|htpasswd|ini|log|sh|sql)$">
+    Order Allow,Deny
+    Deny from all
+</FilesMatch>
